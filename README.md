@@ -8,15 +8,27 @@ The goal is to help businesses identify at-risk customers early and take action 
 📁 Dataset
 	•	The dataset contains customer-level information such as demographics, purchase behavior, browsing habits, and engagement metrics.
 	•	Key columns include:
-	•	CustomerID
-	•	Age
-	•	Tenure
-	•	Order Count
-	•	Total Spend
-	•	Satisfaction Score
-	•	Churn (Target variable: 0 = Active, 1 = Churned)
-
-The dataset is loaded in Python using Pandas
+	• CustomerID
+	• Churn	
+	• Tenure	
+	• PreferredLoginDevice
+	• CityTier	
+	• WarehouseToHome	
+    • PreferredPaymentMode
+    • Gender
+	• HourSpendOnApp
+	• NumberOfDeviceRegistered
+	• PreferedOrderCat
+	• SatisfactionScore
+	• MaritalStatus
+	• NumberOfAddress
+	• Complain
+	• OrderAmountHikeFromlastYear
+	• CouponUsed
+	• OrderCount
+	• DaySinceLastOrder
+	• CashbackAmount
+The dataset is loaded in Jupyter Notebook
 
 🛠️ Tools & Technologies
 	•	Python
